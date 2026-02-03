@@ -1,0 +1,71 @@
+body {
+    background-color: #b7dfe9;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1 {
+    text-align: center;
+    font-size: 48px;
+    margin: 20px 0;
+}
+
+h2 {
+    font-size: 28px;
+    margin-top: 30px;
+}
+
+h3 {
+    margin-top: 20px;
+}
+
+p {
+    font-size: 14px;
+    line-height: 1.6;
+    width: 95%;
+}
+
+#paragraph2 {
+    border: 3px solid green;
+    background-color: white;
+    padding: 15px;
+    width: 70%;
+    margin: 20px 0;
+}
+
+.blue {
+    background-color: #00008b;
+    color: white;
+    padding: 15px;
+    margin: 15px 0;
+}
+
+ol {
+    list-style-type: decimal-leading-zero;
+}
+
+ol a {
+    color: blue;
+}
+
+a[href*="w3schools"] {
+    color: red;
+}
+
+table {
+    border-collapse: collapse;
+    width: 60%;
+}
+
+table, th, td {
+    border: 1px solid black;
+}
+
+th {
+    background-color: #cccccc;
+    padding: 6px;
+}
+
+td {
+    background-color: white;
+    padding: 6px;
+}
